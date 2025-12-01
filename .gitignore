@@ -29,5 +29,4 @@ yarn-error.log
 Homestead.json
 Homestead.yaml
 auth.json
-bootstrap/cache/
 storage/logs/laravel.log
