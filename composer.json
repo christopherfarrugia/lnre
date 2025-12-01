@@ -29,6 +29,11 @@
             "Database\\Seeders\\": "database/seeders/"
         }
     },
+    "config": {
+        "platform": {
+            "php": "8.3.0"
+        }
+    },
     "autoload-dev": {
         "psr-4": {
             "Tests\\": "tests/"
